@@ -1,0 +1,9 @@
+Invest in Learning Generative AI in 2026.
+
+The demand for AI skills is growing rapidly. Learning tools like Python, data analysis, and machine learning can open many opportunities.
+
+---
+
+Data analytics tip for beginners:
+
+Start with SQL and Excel before moving to Python. Strong fundamentals make advanced tools much easier.
